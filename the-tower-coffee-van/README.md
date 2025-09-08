@@ -1,1 +1,1 @@
-This is a website for a fantasy-themed coffee shop
+This is a test website for a coffee shop
