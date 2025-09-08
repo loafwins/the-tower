@@ -1,0 +1,178 @@
+/* You can press ctrl+spacebar to see the autofill options */
+
+/* Dark blue #2a1f69
+Dark magenta #77125d
+Coffee berry orange #cc582e
+Cloud pink #d585be
+Outline purple #500e68
+Text yellow #ffd075
+Gradient yellow #ffb878
+Gradient pink #eb5a82
+Black #000000
+White #ffffff */
+
+body {
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 5px;
+    margin-left: 10%;
+    margin-right: 10%;
+    /* width: 50%; */
+    background-color: #f3b3e1;
+}
+
+/* @media (max-width: 900px) {
+    .body {margin: 0 10px;}
+} */
+
+h1 {
+    border-style: solid;
+    border-width: 3px;
+    border-color: #000000;
+    border-radius: 30px;
+    padding: 20px;
+    margin: 20px;
+    margin-left: 40px;
+    margin-right: 40px;
+    color: #ffd075;
+    background-color: #000000;
+}
+
+p {
+    margin: 20px;
+    margin-left: 50px;
+    margin-right: 50px;
+    color: #500e68;
+}
+
+#slogan {
+    padding: 0px;
+    font-style: italic;
+    margin: 20px;
+    margin-left: 40px;
+    margin-right: 40px;
+}
+
+h3 {
+    border-style: solid;
+    border-width: 3px;
+    border-color: #000000;
+    border-radius: 30px;
+    padding: 10px;
+    margin: 20px;
+    margin-left: 40px;
+    margin-right: 40px;
+    color: #ffd075;
+    background-color: #500e68;
+}
+
+h4 {
+    margin: 10px;
+    margin-left: 40px;
+    margin-right: 40px;
+    color: #f3b3e1;
+    background-color: #af1388;
+}
+
+a {
+    color: #af1388;
+    text-decoration: none;
+}
+
+/* IMAGES */
+
+img {
+    width: 200px;
+    border-style: solid;
+    border-width: 3px;
+    border-radius: 15px;
+    border-color: #500e68;
+    align-items: center;
+}
+
+.firstimage {
+    width: 600px;
+    margin: 5px;
+    margin-left: 40px;
+    margin-right: 40px;
+    border-radius: 30px;
+}
+
+.coffee-images {
+    display: flex;
+    justify-content: center;
+    margin-left: 40px;
+    margin-right: 40px;
+}
+.coffee-images img {
+    width: 200px;
+    margin: 5px;
+    /* padding: 5px; */
+}
+
+.card {
+    text-align: center;
+}
+
+/* the div id is useful here because it helps you colour the whole navbar rather than each little link */
+/* align items is the vertical, and justify content is the horizontal */
+
+#navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #ffd075;
+    background-color: #2a1f69;
+    border-style: solid;
+    border-width: 3px;
+    border-color: #000000;
+    border-radius: 30px;
+    padding: 10px;
+    margin: 20px;
+    margin-left: 40px;
+    margin-right: 40px;
+}
+#navbar a {
+    padding: 10px;
+    color: #ffd075;
+}
+
+.flexy {
+    display: flex;
+    align-items: center;
+}
+
+.iconleft {
+    width: 35px;
+    margin-left: 5px;
+    margin-right: 0px;
+    border: none;
+    align-items: left;
+}
+.iconright {
+    width: 35px;
+    margin-left: 0px;
+    margin-right: 5px;
+    border: none;
+    align-items: right;
+}
+
+#socialbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #ffd075;
+    background-color: #500e68;
+    border-style: solid;
+    border-width: 3px;
+    border-radius: 30px;
+    border-color: #000000;
+    padding: 10px;
+    margin: 20px;
+    margin-left: 40px;
+    margin-right: 40px;  
+}
+#socialbar a {
+    padding: 10px;
+    color: #ffd075;
+}
